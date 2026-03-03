@@ -4,7 +4,7 @@ height:100vh;
 display:flex;
 justify-content:center;
 align-items:center;
-background:linear-gradient(#f5f0e6,#e8dfcf);
+background:linear-gradient(#adc178,#ffb3c6);
 font-family:Georgia, serif;
 overflow:hidden;
 }
@@ -63,7 +63,7 @@ width:0;
 height:0;
 border-left:210px solid transparent;
 border-right:210px solid transparent;
-border-top:130px solid #8b6f47;
+border-top:130px solid #ffd1dc;
 transform-origin:top;
 transition:transform 2.4s ease;
 z-index:3;
